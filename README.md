@@ -38,11 +38,9 @@ Both check that the points are distinct and on the grid. Both test **all 435,897
 <details>
 <summary>How one determinant checks both spheres and planes</summary>
 
-For each of five points, write one row $(x,y,z,x^2+y^2+z^2,1)$. The determinant is zero exactly when all five satisfy
+For each of five points, write one row $(x,y,z,x^2+y^2+z^2,1)$. The determinant is zero exactly when all five satisfy the same equation
 
-$$
-A(x^2+y^2+z^2)+Bx+Cy+Dz+E=0
-$$
+$A(x^2+y^2+z^2)+Bx+Cy+Dz+E=0$
 
 with at least one nonzero coefficient. If $A=0$, this is a plane. Otherwise, completing the square gives a sphere.
 
@@ -63,11 +61,7 @@ Every symmetry fixes the center of mass. All images of a point lie at the same d
 
 Suppose $g>4$. If a point has $r$ distinct images, each occurs equally often among the $g$ maps. So $s=g/r$ maps fix the point. Thus $s \ge g/4$ and $s \ge 2$. Excluding the identity leaves at least $s-1 \ge s/2 \ge g/8$ symmetries fixing each point.
 
-Conversely, only the identity can fix four points that do not lie in a plane. Every other symmetry therefore fixes at most four points of the set. Count each time a symmetry other than the identity fixes a point. The two bounds contradict each other for $n \ge 32$ points.
-
-$$
-4g \le ng/8 \le 4(g-1).
-$$
+Conversely, only the identity can fix four points that do not lie in a plane. Every other symmetry therefore fixes at most four points of the set. Counting how many points each of these symmetries fixes gives $ng/8 \le 4(g-1)$. But for $n \ge 32$, we have $ng/8 \ge 4g$, a contradiction.
 
 </details>
 
