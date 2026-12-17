@@ -37,20 +37,20 @@ Start at $(6,6,6)$. For each of these nine seeds, include the seed and its first
 ( 8, 9, 7)   (11, 9,11)    (12, 5, 9)
 ```
 
-The map is a quarter-turn around the vertical axis followed by reflection in the horizontal midplane. It has order four. Each line after the center in [points.json](points.json) gives one orbit, so the total is $1+9\\cdot4=37$.
+The map is a quarter-turn around the vertical axis followed by reflection in the horizontal midplane. It has order four. Each line after the center in [points.json](points.json) gives one orbit, so the total is $1+9\cdot4=37$.
 
 ## Why four symmetries are maximal
 
-**Proposition.** If a finite set of $n\\ge 32$ points in three-dimensional Euclidean space has no five on a common sphere or plane, its full Euclidean symmetry group has order at most four.
+**Proposition.** If a finite set of $n\ge 32$ points in three-dimensional Euclidean space has no five on a common sphere or plane, its full Euclidean symmetry group has order at most four.
 
 **Proof.** The points span space, so an isometry is determined by its action on them. The group is therefore finite. Write $g$ for its order. Every symmetry fixes the centroid, so each orbit lies on a sphere about the centroid or consists of the centroid alone. Each orbit has at most four points.
 
-Suppose $g>4$. For any point, its stabilizer has size $s\\ge g/4$ by the orbit–stabilizer theorem. In particular $s\\ge 2$, so at least $s-1\\ge s/2\\ge g/8$ nonidentity symmetries fix that point.
+Suppose $g>4$. For any point, its stabilizer has size $s\ge g/4$ by the orbit–stabilizer theorem. In particular $s\ge 2$, so at least $s-1\ge s/2\ge g/8$ nonidentity symmetries fix that point.
 
 Conversely, a nonidentity isometry cannot fix four affinely independent points. Its fixed points are therefore contained in a plane, so it fixes at most four points of the set. Counting pairs of a point and a nonidentity symmetry fixing it gives
 
 $$
-4g \\le ng/8 \\le 4(g-1),
+4g \le ng/8 \le 4(g-1),
 $$
 
 a contradiction. Thus the four powers of $T$ give the complete symmetry group of this certificate. This proves maximality of the **group order**. Whether 37 is the maximum **number of points** is a separate question.
